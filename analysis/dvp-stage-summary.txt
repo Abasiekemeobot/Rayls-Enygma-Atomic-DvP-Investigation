@@ -1,0 +1,802 @@
+
+==================================================
+STAGE: offer
+==================================================
+
+--- TRANSACTION SUMMARY ---
+{
+  "hash": "0x48055891069e1ba0f575a6e92b9b40c21b8f84b47d3930d0fe1208800ce70eb1",
+  "block": null,
+  "timestamp": "2026-12-25T14:56:23.000000Z",
+  "status": "ok",
+  "from": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+  "to": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+  "value": "0",
+  "gas_used": "1805281",
+  "gas_price": "48000000000",
+  "fee": {
+    "type": "actual",
+    "value": "86653488000000000"
+  },
+  "method": "relay",
+  "result": "success"
+}
+
+--- EVENT INVENTORY ---
+0	PriceUsed(address indexed signer, uint256 rate, uint256 signedRate, uint256 timestamp)	SignedRlsRate
+1	CoinLocked(uint256 indexed vaultId, uint256 indexed treeNumber, uint256 indexed nullifier)	SharedVaultProxy
+2	EncryptedNote(uint256 indexed vaultId, uint256 indexed commitment, bytes ciphertextI, bytes ciphertextII)	RelayedPrivateSwaps
+3	EncryptedNote(uint256 indexed vaultId, uint256 indexed commitment, bytes ciphertextI, bytes ciphertextII)	RelayedPrivateSwaps
+4	EncryptedNote(uint256 indexed vaultId, uint256 indexed commitment, bytes ciphertextI, bytes ciphertextII)	RelayedPrivateSwaps
+5	EncryptedNote(uint256 indexed vaultId, uint256 indexed commitment, bytes ciphertextI, bytes ciphertextII)	RelayedPrivateSwaps
+6	Offered(uint256 indexed commitB, uint256 commitA, uint256 deadline, bytes termsCapsule, bytes termsNote, bytes keysCapsule, bytes keysNote)	RelayedPrivateSwaps
+7	Nullifier(uint256 indexed vaultId, uint256 indexed treeNumber, uint256 indexed nullifier)	SharedVaultProxy
+8	Commitment(uint256 indexed vaultId, uint256 indexed commitment)	SharedVaultProxy
+9	EncryptedNote(uint256 indexed vaultId, uint256 indexed commitment, bytes ciphertextI, bytes ciphertextII)	SharedVaultProxy
+10	FeePaidOut(uint256 indexed vaultId, address indexed token, address indexed to, uint256 amount)	SharedVaultProxy
+11	Transfer(address indexed from, address indexed to, uint256 value)	ERC1967Proxy
+12	Transfer(address indexed from, address indexed to, uint256 value)	ERC1967Proxy
+13	Transfer(address indexed from, address indexed to, uint256 value)	ERC1967Proxy
+14	FeeSettled(bytes32 indexed action, address indexed token, uint256 amount, uint256 relayerPart, uint256 treasuryPart)	EnygmaRelay
+
+--- EVENT COUNT ---
+15
+
+--- DECODED EVENT PARAMETERS ---
+[
+  {
+    "index": 0,
+    "event": "PriceUsed(address indexed signer, uint256 rate, uint256 signedRate, uint256 timestamp)",
+    "parameters": [
+      {
+        "name": "signer",
+        "type": "address",
+        "value": "0x0B5d2D03449DF2D00eBeFefe0b010C2fF02Fcb0A"
+      },
+      {
+        "name": "rate",
+        "type": "uint256",
+        "value": "1000000000000000000000"
+      },
+      {
+        "name": "signedRate",
+        "type": "uint256",
+        "value": "1033527636529000785481"
+      },
+      {
+        "name": "timestamp",
+        "type": "uint256",
+        "value": "1798210582"
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "event": "CoinLocked(uint256 indexed vaultId, uint256 indexed treeNumber, uint256 indexed nullifier)",
+    "parameters": [
+      {
+        "name": "vaultId",
+        "type": "uint256",
+        "value": "2"
+      },
+      {
+        "name": "treeNumber",
+        "type": "uint256",
+        "value": "0"
+      },
+      {
+        "name": "nullifier",
+        "type": "uint256",
+        "value": "13367181603125967467995593522044689746984790515975907655353953930576044746336"
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "event": "EncryptedNote(uint256 indexed vaultId, uint256 indexed commitment, bytes ciphertextI, bytes ciphertextII)",
+    "parameters": [
+      {
+        "name": "vaultId",
+        "type": "uint256",
+        "value": "2"
+      },
+      {
+        "name": "commitment",
+        "type": "uint256",
+        "value": "17538291589826605938797640403873112274242649171510341580884776449416415731373"
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "event": "EncryptedNote(uint256 indexed vaultId, uint256 indexed commitment, bytes ciphertextI, bytes ciphertextII)",
+    "parameters": [
+      {
+        "name": "vaultId",
+        "type": "uint256",
+        "value": "2"
+      },
+      {
+        "name": "commitment",
+        "type": "uint256",
+        "value": "830771192187455292994255900838680760770187484168187448719982554150468843673"
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "event": "EncryptedNote(uint256 indexed vaultId, uint256 indexed commitment, bytes ciphertextI, bytes ciphertextII)",
+    "parameters": [
+      {
+        "name": "vaultId",
+        "type": "uint256",
+        "value": "2"
+      },
+      {
+        "name": "commitment",
+        "type": "uint256",
+        "value": "18898575914453194363030684200989333749668330831912695867770674890234642978845"
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "event": "EncryptedNote(uint256 indexed vaultId, uint256 indexed commitment, bytes ciphertextI, bytes ciphertextII)",
+    "parameters": [
+      {
+        "name": "vaultId",
+        "type": "uint256",
+        "value": "2"
+      },
+      {
+        "name": "commitment",
+        "type": "uint256",
+        "value": "2390766734045059835461305335649440744560151111800659469859438965923993537109"
+      }
+    ]
+  },
+  {
+    "index": 6,
+    "event": "Offered(uint256 indexed commitB, uint256 commitA, uint256 deadline, bytes termsCapsule, bytes termsNote, bytes keysCapsule, bytes keysNote)",
+    "parameters": [
+      {
+        "name": "commitB",
+        "type": "uint256",
+        "value": "17538291589826605938797640403873112274242649171510341580884776449416415731373"
+      },
+      {
+        "name": "commitA",
+        "type": "uint256",
+        "value": "18898575914453194363030684200989333749668330831912695867770674890234642978845"
+      },
+      {
+        "name": "deadline",
+        "type": "uint256",
+        "value": "1798296480"
+      },
+      {
+        "name": "termsCapsule",
+        "type": "bytes",
+        "value": "0xcf1d62254de74b8c80586152d3a7e52da04782ad780f6ea4bcbd6e5a6a8fc62a4ce8aa787a327495f99cd5f83d6ae8827abbe142c3781410db7fedd837970092667dffa087789426b43cabf8a6b93e26ad1bde4089337de20e5766e95ff88fa7fdbf41b09ac2f7f94b4540ad303bfb55c1d6ab5cd3a9caaa90fc57254632d14f22c9504fbaf3dc55dcfa97fa75a5947a1d2c92e4bb5e94135d4a3382b8c63aa597043f2da893c3313cfd2b6308df3edd6c45fea155ae2fbf93e8f198b82be33d71b7e86b23616ef443fb1d78a7696ab8db516036a37380bfcce4b54301aca1c5c49687e1326a330ac869e6864d7248df2e7fbccdf34c53965c78633d78a79bcf7d8adc13f47726e55039d130aba02a8fc62bc1b1a6997defe47fab2905583363761166380b5358268c43f66ed67fb0842456a49a068bed0f9f0e30039dcdcbd571123165fd46fa96e445facf1cd345f4bf49747a34a5fa03391f6e083d6f56d19eeb5fa4c2c3e130a7f50d5c38211d067426b0d953132c686d836c25f9273b6daf9f9ee3cebbcec60d38b2b65d4f480831e6d73eb29fffc13ffe4d17c53ef25826848e84bd9d28a2e1a3ab97b9478013c30c6248eaabd177e2e53d482e6a91dc2082a8dc85a4f692c28603fdd05132dfbc4dbbe3908a2fde602937ab39fe736870d543075d15726f1a9be8c66395bdfca20899be04a86fe26e8bf21fc5be5d848f71bfd0b39646c97acddcccfa345da33349a8327e1643986f03e114f65c05eb7301d25f0b700db36dcc92d1dd1383742e9706128dd0d61bed6df9b61ec660e1bfd5456910151f56edc5edfc38964b5cbde8503712ef821b0f1b5ccc1203a7d862d2122df3252f0fc6bf5c6016341ba6c3c52177bbc868182f9bf34ebd369bc8461c48daac605163c5430d514a78c9d6cc7ec0036e92a2fb88d2a7b188d48817e0b6c7aeb3c1e03943e4482bc6e16a473bdd075deff2742ed4ffabbd1507e54936fd399fee1dbf206da8959c811eae53144112d12fa80d4eb7281725169b909380a4fe4ac8e2e4b773381cf6b37ec6eac32632dcf9147da65acd9c71c497a425e30ab8753515823c924521b54d83da501bb35fa9b13592773f4a9b7fa26b3a7a37b387a2c1452aa3a8b60cadb8c555c62e9453ae5a5412774e6a2a2b6a978c040accb59278b564770f8b879e4ffed95de4e997fdd872a3202d65022972bb0f9d81170298257f5a6c8dc64722bc0936944ce28786cbb8031c8d674a3b4bc3512e77bccc7bc657b761dd936c2456536704c64ea0b72415c46647db495b5fa624fa6327457d61b6f16fb2139be6a525f24626d8e03c153e52cf77da009eb3958c7ed6a5818f4249eaff0dd9ad520ffa1e3445b9ff154fe2950b3da695ec015e0f6c5cb4c5277e6d63c80b046158d03669d45c2ea0f78b6126a63ebcad41395d67020c448a2eac868a59ef2d83941982239ba1dfc5d191d468762df79177117b382871bfdafc17896ca28be17264e2cca7b8e0e752dc9a4085b5599d5c456987f405"
+      },
+      {
+        "name": "termsNote",
+        "type": "bytes",
+        "value": "0x29b4a75d48a6502207539a3a93235a318e749fe71a1a9c79a45830f6f8ef3b00114fbdafaab167da24638b33747b54238f98c233554835ef0f99acd146de321df762d7d6c0ced1b8ce141de667ee8b0f153199e5cbac2ec1571f84e7703b60ccdbe57d3ac79b05695580d6b1"
+      },
+      {
+        "name": "keysCapsule",
+        "type": "bytes",
+        "value": "0x59a3375199a4cda8fc82fba1fb3146f695824ad162eb2b916332b9e7f363f7b6d13b9d5c49f7e522bd5f45554d8e0bcb7f3404c1d1dcb8a25cb64df1dcea0d540f4ddbc3998a76835a4ee6b08e621687bfc8dc7376f755637ef27bc59ce85a49c632e9971214ef783dfc3eeee8b121cb2ff4f724ea2309395fbd7125908b2d1c550c130ee403a041bbd929820c279b5b7438986205c3ae27cee0b304dc040ac29877f31b9bdcd3c32172fb430f5edf79f8c9a3f29e0ea298c0d64979a68b12ca729c662385c0189585c89fdc93fe4a7aaa77b949e7cad5bc71920c7da0f8a4fe655d816715a4776aa0caaa33b99d6baa969d18b8afa25109fa9f984d61e12f86cb9e6c075585a614385cfbe9681240519c22690858aeac050a576b9327cbd27fb5890f65589e48d74f5557358b400288e60850dfdb69e92db30073a095766526e89fcd787335d4223c107ae949d7b89ebd18249850a5dffaa74a13f5476568f4948ee48b60c43fdf5dfe43cab84bd30edbdc64b46ffcd8a26d36996eeae12b4dfbd22576b7f78f2e4cb451a65f60bfd93e7b5609ec200c7cfa3847d2362f14aeae9df6c69d8f77c0681f99714af53a94868cc7dceeeac0ff7e002c16aecc792fd9a165e263685e9d6210eb006e5332993f894fbc13d771f14ebca1199c4012eb319b4eeef4082fd41038a98c5c211e314f6b4cf485b3b6f3a401cf519569ecb432928136230f2ba9e253249a1fbc618899f8b1fb8777729b5ea4310855c76c94d8baa135ef543e64ac03e8224ce438b88f1d1d54f7e72ef88f8f8a2bc1a626ddbb18eb35b2874b7f7fe75015089cd5b353a8a9eeb221fd9b1a906db13ebf53c2229e21e7136793da915a17ddd587d1341eef7f08e1bf1a7415eb876e2c4dcfdc9b35e52bc31e73f1c5b812db70dfdb394969605077771f144d75cd4209682e915d3c471fa87a254b52ac629a02dbba058bf35b936793bc61a90d89100c0b120b96895e3f3e37341a7ef104124583190f086078927dafc9d9c9169b2f66b29332a9f6e61b13b4b989eec0f445cc396520c7f9d5a2ceff7b2c2c7125dc6fe9c46d747a1a465c600dff1aca71791aaa55dc2c8dc61260bfa51a01e38a3d117a2991013d58c29a19ada99bec70ed7b1b63762c8aecd73ba3fd9778234ff0c43a22ee9f69913ce07c02c572b971f8ab16b7bd2063bd3e04fbb937c7d176e02d0252cb5fbd78c5abd963efdb3705336d849f9ba7a3d0a986316301fc27c03ad985aa9d83e4b6cc9e83d4f7d3db07472733dd2d1ba2f6f97d4532065df6b70006eec5a6bb8289b7ef6fe4f1cb31c64e50186c7be25c883cd7f28874dedba872f797cdb2213ce13658071dbfb017b5ac02ecb3cfb49506f08ca183e0cdd3eedfa61e5743741e9e2e8dae53e57bee98de583bd100cb5e9ecc63c8c6b27908382e91a86078728b31078d5ca014ae7e829aa06d80ee1aa192172d2b571fe8c1fe3dc19cbd0133c562ed882768713a317efb0bc67ce1a3a90eb3743882e06b847196928e4aae"
+      },
+      {
+        "name": "keysNote",
+        "type": "bytes",
+        "value": "0x6d0bbc5a5824ad6c3a735b86909afec79828eb840270ff011141592841e8d433aa5822c3c4ab37c74324e6e3659fd696790442123870da71dec485637a5f470d0bad30cd019b76e7ee03d9a0976aac3f746c7ab673f16da2dc926a052b13da0ac19fec4cea7b37c65be8ca55"
+      }
+    ]
+  },
+  {
+    "index": 7,
+    "event": "Nullifier(uint256 indexed vaultId, uint256 indexed treeNumber, uint256 indexed nullifier)",
+    "parameters": [
+      {
+        "name": "vaultId",
+        "type": "uint256",
+        "value": "2"
+      },
+      {
+        "name": "treeNumber",
+        "type": "uint256",
+        "value": "0"
+      },
+      {
+        "name": "nullifier",
+        "type": "uint256",
+        "value": "18433125860832237096153721579727174713984131735835668885417576490815601175936"
+      }
+    ]
+  },
+  {
+    "index": 8,
+    "event": "Commitment(uint256 indexed vaultId, uint256 indexed commitment)",
+    "parameters": [
+      {
+        "name": "vaultId",
+        "type": "uint256",
+        "value": "2"
+      },
+      {
+        "name": "commitment",
+        "type": "uint256",
+        "value": "13605824107931486654810635873547565905326343498652574983208632432216436420625"
+      }
+    ]
+  },
+  {
+    "index": 9,
+    "event": "EncryptedNote(uint256 indexed vaultId, uint256 indexed commitment, bytes ciphertextI, bytes ciphertextII)",
+    "parameters": [
+      {
+        "name": "vaultId",
+        "type": "uint256",
+        "value": "2"
+      },
+      {
+        "name": "commitment",
+        "type": "uint256",
+        "value": "13605824107931486654810635873547565905326343498652574983208632432216436420625"
+      }
+    ]
+  },
+  {
+    "index": 10,
+    "event": "FeePaidOut(uint256 indexed vaultId, address indexed token, address indexed to, uint256 amount)",
+    "parameters": [
+      {
+        "name": "vaultId",
+        "type": "uint256",
+        "value": "2"
+      },
+      {
+        "name": "token",
+        "type": "address",
+        "value": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA"
+      },
+      {
+        "name": "to",
+        "type": "address",
+        "value": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3"
+      },
+      {
+        "name": "amount",
+        "type": "uint256",
+        "value": "126960000000000000000"
+      }
+    ]
+  },
+  {
+    "index": 11,
+    "event": "Transfer(address indexed from, address indexed to, uint256 value)",
+    "parameters": [
+      {
+        "name": "from",
+        "type": "address",
+        "value": "0x9C5Ad5e5Ea5b5910E7fD1E1CC7b70ce0e4bF06c2"
+      },
+      {
+        "name": "to",
+        "type": "address",
+        "value": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3"
+      },
+      {
+        "name": "value",
+        "type": "uint256",
+        "value": "126960000000000000000"
+      }
+    ]
+  },
+  {
+    "index": 12,
+    "event": "Transfer(address indexed from, address indexed to, uint256 value)",
+    "parameters": [
+      {
+        "name": "from",
+        "type": "address",
+        "value": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3"
+      },
+      {
+        "name": "to",
+        "type": "address",
+        "value": "0x71AF09966CBED4434ccA97c40Fa38B8083548B95"
+      },
+      {
+        "name": "value",
+        "type": "uint256",
+        "value": "16560000000000000000"
+      }
+    ]
+  },
+  {
+    "index": 13,
+    "event": "Transfer(address indexed from, address indexed to, uint256 value)",
+    "parameters": [
+      {
+        "name": "from",
+        "type": "address",
+        "value": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3"
+      },
+      {
+        "name": "to",
+        "type": "address",
+        "value": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8"
+      },
+      {
+        "name": "value",
+        "type": "uint256",
+        "value": "110400000000000000000"
+      }
+    ]
+  },
+  {
+    "index": 14,
+    "event": "FeeSettled(bytes32 indexed action, address indexed token, uint256 amount, uint256 relayerPart, uint256 treasuryPart)",
+    "parameters": [
+      {
+        "name": "action",
+        "type": "bytes32",
+        "value": "0x291c4c68f5e60c9dad2a44923139fa730c2ed15bdc00b00ea265ddc5fd7b6d83"
+      },
+      {
+        "name": "token",
+        "type": "address",
+        "value": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA"
+      },
+      {
+        "name": "amount",
+        "type": "uint256",
+        "value": "126960000000000000000"
+      },
+      {
+        "name": "relayerPart",
+        "type": "uint256",
+        "value": "110400000000000000000"
+      },
+      {
+        "name": "treasuryPart",
+        "type": "uint256",
+        "value": "16560000000000000000"
+      }
+    ]
+  }
+]
+
+--- ENCRYPTED NOTE BYTE LENGTHS ---
+[
+  {
+    "index": 2,
+    "vaultId": "2",
+    "commitment": "17538291589826605938797640403873112274242649171510341580884776449416415731373",
+    "ciphertextI_bytes": 1088,
+    "ciphertextII_bytes": 108
+  },
+  {
+    "index": 3,
+    "vaultId": "2",
+    "commitment": "830771192187455292994255900838680760770187484168187448719982554150468843673",
+    "ciphertextI_bytes": 1088,
+    "ciphertextII_bytes": 108
+  },
+  {
+    "index": 4,
+    "vaultId": "2",
+    "commitment": "18898575914453194363030684200989333749668330831912695867770674890234642978845",
+    "ciphertextI_bytes": 1088,
+    "ciphertextII_bytes": 108
+  },
+  {
+    "index": 5,
+    "vaultId": "2",
+    "commitment": "2390766734045059835461305335649440744560151111800659469859438965923993537109",
+    "ciphertextI_bytes": 1088,
+    "ciphertextII_bytes": 108
+  },
+  {
+    "index": 9,
+    "vaultId": "2",
+    "commitment": "13605824107931486654810635873547565905326343498652574983208632432216436420625",
+    "ciphertextI_bytes": 1088,
+    "ciphertextII_bytes": 108
+  }
+]
+
+==================================================
+STAGE: settlement
+==================================================
+
+--- TRANSACTION SUMMARY ---
+{
+  "hash": "0x9e0730a4df5ef91d13786b9e838d1fae1a88b652c19e1340b20bb2b591b7eb73",
+  "block": null,
+  "timestamp": "2026-12-25T15:00:22.000000Z",
+  "status": "ok",
+  "from": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+  "to": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+  "value": "0",
+  "gas_used": "2587360",
+  "gas_price": "48000000000",
+  "fee": {
+    "type": "actual",
+    "value": "124193280000000000"
+  },
+  "method": "relay",
+  "result": "success"
+}
+
+--- EVENT INVENTORY ---
+0	PriceUsed(address indexed signer, uint256 rate, uint256 signedRate, uint256 timestamp)	SignedRlsRate
+1	CoinUnlocked(uint256 indexed vaultId, uint256 indexed treeNumber, uint256 indexed nullifier)	SharedVaultProxy
+2	Nullifier(uint256 indexed vaultId, uint256 indexed treeNumber, uint256 indexed nullifier)	SharedVaultProxy
+3	Nullifier(uint256 indexed vaultId, uint256 indexed treeNumber, uint256 indexed nullifier)	SharedVaultProxy
+4	Commitment(uint256 indexed vaultId, uint256 indexed commitment)	SharedVaultProxy
+5	Commitment(uint256 indexed vaultId, uint256 indexed commitment)	SharedVaultProxy
+6	Commitment(uint256 indexed vaultId, uint256 indexed commitment)	SharedVaultProxy
+7	Commitment(uint256 indexed vaultId, uint256 indexed commitment)	SharedVaultProxy
+8	EncryptedNote(uint256 indexed vaultId, uint256 indexed commitment, bytes ciphertextI, bytes ciphertextII)	RelayedPrivateSwaps
+9	Settled(uint256 indexed commitB)	RelayedPrivateSwaps
+10	Nullifier(uint256 indexed vaultId, uint256 indexed treeNumber, uint256 indexed nullifier)	Erc20CoinVault
+11	Commitment(uint256 indexed vaultId, uint256 indexed commitment)	Erc20CoinVault
+12	Commitment(uint256 indexed vaultId, uint256 indexed commitment)	Erc20CoinVault
+13	EncryptedNote(uint256 indexed vaultId, uint256 indexed commitment, bytes ciphertextI, bytes ciphertextII)	Erc20CoinVault
+14	EncryptedNote(uint256 indexed vaultId, uint256 indexed commitment, bytes ciphertextI, bytes ciphertextII)	Erc20CoinVault
+15	Transfer(address indexed from, address indexed to, uint256 value)	ERC1967Proxy
+16	FeeSettled(bytes32 indexed action, address indexed token, uint256 amount, uint256 relayerPart, uint256 treasuryPart)	EnygmaRelay
+
+--- EVENT COUNT ---
+17
+
+--- DECODED EVENT PARAMETERS ---
+[
+  {
+    "index": 0,
+    "event": "PriceUsed(address indexed signer, uint256 rate, uint256 signedRate, uint256 timestamp)",
+    "parameters": [
+      {
+        "name": "signer",
+        "type": "address",
+        "value": "0x0B5d2D03449DF2D00eBeFefe0b010C2fF02Fcb0A"
+      },
+      {
+        "name": "rate",
+        "type": "uint256",
+        "value": "1000000000000000000000"
+      },
+      {
+        "name": "signedRate",
+        "type": "uint256",
+        "value": "1022766788716836786875"
+      },
+      {
+        "name": "timestamp",
+        "type": "uint256",
+        "value": "1798210791"
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "event": "CoinUnlocked(uint256 indexed vaultId, uint256 indexed treeNumber, uint256 indexed nullifier)",
+    "parameters": [
+      {
+        "name": "vaultId",
+        "type": "uint256",
+        "value": "2"
+      },
+      {
+        "name": "treeNumber",
+        "type": "uint256",
+        "value": "0"
+      },
+      {
+        "name": "nullifier",
+        "type": "uint256",
+        "value": "13367181603125967467995593522044689746984790515975907655353953930576044746336"
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "event": "Nullifier(uint256 indexed vaultId, uint256 indexed treeNumber, uint256 indexed nullifier)",
+    "parameters": [
+      {
+        "name": "vaultId",
+        "type": "uint256",
+        "value": "2"
+      },
+      {
+        "name": "treeNumber",
+        "type": "uint256",
+        "value": "0"
+      },
+      {
+        "name": "nullifier",
+        "type": "uint256",
+        "value": "13367181603125967467995593522044689746984790515975907655353953930576044746336"
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "event": "Nullifier(uint256 indexed vaultId, uint256 indexed treeNumber, uint256 indexed nullifier)",
+    "parameters": [
+      {
+        "name": "vaultId",
+        "type": "uint256",
+        "value": "2"
+      },
+      {
+        "name": "treeNumber",
+        "type": "uint256",
+        "value": "0"
+      },
+      {
+        "name": "nullifier",
+        "type": "uint256",
+        "value": "3446380099536310869291825125747669066806377933707752920754889933533726710278"
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "event": "Commitment(uint256 indexed vaultId, uint256 indexed commitment)",
+    "parameters": [
+      {
+        "name": "vaultId",
+        "type": "uint256",
+        "value": "2"
+      },
+      {
+        "name": "commitment",
+        "type": "uint256",
+        "value": "17538291589826605938797640403873112274242649171510341580884776449416415731373"
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "event": "Commitment(uint256 indexed vaultId, uint256 indexed commitment)",
+    "parameters": [
+      {
+        "name": "vaultId",
+        "type": "uint256",
+        "value": "2"
+      },
+      {
+        "name": "commitment",
+        "type": "uint256",
+        "value": "830771192187455292994255900838680760770187484168187448719982554150468843673"
+      }
+    ]
+  },
+  {
+    "index": 6,
+    "event": "Commitment(uint256 indexed vaultId, uint256 indexed commitment)",
+    "parameters": [
+      {
+        "name": "vaultId",
+        "type": "uint256",
+        "value": "2"
+      },
+      {
+        "name": "commitment",
+        "type": "uint256",
+        "value": "18898575914453194363030684200989333749668330831912695867770674890234642978845"
+      }
+    ]
+  },
+  {
+    "index": 7,
+    "event": "Commitment(uint256 indexed vaultId, uint256 indexed commitment)",
+    "parameters": [
+      {
+        "name": "vaultId",
+        "type": "uint256",
+        "value": "2"
+      },
+      {
+        "name": "commitment",
+        "type": "uint256",
+        "value": "2093864254990537921590958517620860834042600305601717135879776627739558379262"
+      }
+    ]
+  },
+  {
+    "index": 8,
+    "event": "EncryptedNote(uint256 indexed vaultId, uint256 indexed commitment, bytes ciphertextI, bytes ciphertextII)",
+    "parameters": [
+      {
+        "name": "vaultId",
+        "type": "uint256",
+        "value": "2"
+      },
+      {
+        "name": "commitment",
+        "type": "uint256",
+        "value": "2093864254990537921590958517620860834042600305601717135879776627739558379262"
+      }
+    ]
+  },
+  {
+    "index": 9,
+    "event": "Settled(uint256 indexed commitB)",
+    "parameters": [
+      {
+        "name": "commitB",
+        "type": "uint256",
+        "value": "17538291589826605938797640403873112274242649171510341580884776449416415731373"
+      }
+    ]
+  },
+  {
+    "index": 10,
+    "event": "Nullifier(uint256 indexed vaultId, uint256 indexed treeNumber, uint256 indexed nullifier)",
+    "parameters": [
+      {
+        "name": "vaultId",
+        "type": "uint256",
+        "value": "1"
+      },
+      {
+        "name": "treeNumber",
+        "type": "uint256",
+        "value": "0"
+      },
+      {
+        "name": "nullifier",
+        "type": "uint256",
+        "value": "18969657226498114159018641908303132807871350279433629976097288185690238353846"
+      }
+    ]
+  },
+  {
+    "index": 11,
+    "event": "Commitment(uint256 indexed vaultId, uint256 indexed commitment)",
+    "parameters": [
+      {
+        "name": "vaultId",
+        "type": "uint256",
+        "value": "1"
+      },
+      {
+        "name": "commitment",
+        "type": "uint256",
+        "value": "15387590189271572313496384341113530552696685805467004177910611307688046338952"
+      }
+    ]
+  },
+  {
+    "index": 12,
+    "event": "Commitment(uint256 indexed vaultId, uint256 indexed commitment)",
+    "parameters": [
+      {
+        "name": "vaultId",
+        "type": "uint256",
+        "value": "1"
+      },
+      {
+        "name": "commitment",
+        "type": "uint256",
+        "value": "13854773495890685101269031492228377384132469235180476177023200577313320477932"
+      }
+    ]
+  },
+  {
+    "index": 13,
+    "event": "EncryptedNote(uint256 indexed vaultId, uint256 indexed commitment, bytes ciphertextI, bytes ciphertextII)",
+    "parameters": [
+      {
+        "name": "vaultId",
+        "type": "uint256",
+        "value": "1"
+      },
+      {
+        "name": "commitment",
+        "type": "uint256",
+        "value": "15387590189271572313496384341113530552696685805467004177910611307688046338952"
+      }
+    ]
+  },
+  {
+    "index": 14,
+    "event": "EncryptedNote(uint256 indexed vaultId, uint256 indexed commitment, bytes ciphertextI, bytes ciphertextII)",
+    "parameters": [
+      {
+        "name": "vaultId",
+        "type": "uint256",
+        "value": "1"
+      },
+      {
+        "name": "commitment",
+        "type": "uint256",
+        "value": "13854773495890685101269031492228377384132469235180476177023200577313320477932"
+      }
+    ]
+  },
+  {
+    "index": 15,
+    "event": "Transfer(address indexed from, address indexed to, uint256 value)",
+    "parameters": [
+      {
+        "name": "from",
+        "type": "address",
+        "value": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8"
+      },
+      {
+        "name": "to",
+        "type": "address",
+        "value": "0x71AF09966CBED4434ccA97c40Fa38B8083548B95"
+      },
+      {
+        "name": "value",
+        "type": "uint256",
+        "value": "20160000000000000000"
+      }
+    ]
+  },
+  {
+    "index": 16,
+    "event": "FeeSettled(bytes32 indexed action, address indexed token, uint256 amount, uint256 relayerPart, uint256 treasuryPart)",
+    "parameters": [
+      {
+        "name": "action",
+        "type": "bytes32",
+        "value": "0x63b61a3cd5d353d0275c0a400a17636234401ed9a211ea8a36b0f68797cf1cc0"
+      },
+      {
+        "name": "token",
+        "type": "address",
+        "value": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA"
+      },
+      {
+        "name": "amount",
+        "type": "uint256",
+        "value": "154560000000000000000"
+      },
+      {
+        "name": "relayerPart",
+        "type": "uint256",
+        "value": "134400000000000000000"
+      },
+      {
+        "name": "treasuryPart",
+        "type": "uint256",
+        "value": "20160000000000000000"
+      }
+    ]
+  }
+]
+
+--- ENCRYPTED NOTE BYTE LENGTHS ---
+[
+  {
+    "index": 8,
+    "vaultId": "2",
+    "commitment": "2093864254990537921590958517620860834042600305601717135879776627739558379262",
+    "ciphertextI_bytes": 1088,
+    "ciphertextII_bytes": 108
+  },
+  {
+    "index": 13,
+    "vaultId": "1",
+    "commitment": "15387590189271572313496384341113530552696685805467004177910611307688046338952",
+    "ciphertextI_bytes": 1088,
+    "ciphertextII_bytes": 108
+  },
+  {
+    "index": 14,
+    "vaultId": "1",
+    "commitment": "13854773495890685101269031492228377384132469235180476177023200577313320477932",
+    "ciphertextI_bytes": 1088,
+    "ciphertextII_bytes": 108
+  }
+]

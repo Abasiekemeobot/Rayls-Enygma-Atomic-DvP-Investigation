@@ -1,0 +1,30 @@
+
+===== slot-0: verifiers(uint256) =====
+{"request_error": "HTTP Error 403: Forbidden"}
+JSON SHA-256: 53199aa68818b7df8c64fe5da3105e5f33842b16cab6d579da983246951cc1f3
+Headers SHA-256: ecbeea382e0486b26c870ada4d34429c6d2ed4b34d94356ccec6dc7466cdebb8
+
+===== slot-16: verifiers(uint256) =====
+{"request_error": "HTTP Error 403: Forbidden"}
+JSON SHA-256: 53199aa68818b7df8c64fe5da3105e5f33842b16cab6d579da983246951cc1f3
+Headers SHA-256: ecbeea382e0486b26c870ada4d34429c6d2ed4b34d94356ccec6dc7466cdebb8
+
+===== slot-17: verifiers(uint256) =====
+{"request_error": "HTTP Error 403: Forbidden"}
+JSON SHA-256: 53199aa68818b7df8c64fe5da3105e5f33842b16cab6d579da983246951cc1f3
+Headers SHA-256: ecbeea382e0486b26c870ada4d34429c6d2ed4b34d94356ccec6dc7466cdebb8
+
+===== legacy-address: LEGACY() =====
+{"request_error": "HTTP Error 403: Forbidden"}
+JSON SHA-256: 53199aa68818b7df8c64fe5da3105e5f33842b16cab6d579da983246951cc1f3
+Headers SHA-256: ecbeea382e0486b26c870ada4d34429c6d2ed4b34d94356ccec6dc7466cdebb8
+
+===== legacy-retired: legacyRetired() =====
+{"request_error": "HTTP Error 403: Forbidden"}
+JSON SHA-256: 53199aa68818b7df8c64fe5da3105e5f33842b16cab6d579da983246951cc1f3
+Headers SHA-256: ecbeea382e0486b26c870ada4d34429c6d2ed4b34d94356ccec6dc7466cdebb8
+
+===== owner: owner() =====
+{"request_error": "HTTP Error 403: Forbidden"}
+JSON SHA-256: 53199aa68818b7df8c64fe5da3105e5f33842b16cab6d579da983246951cc1f3
+Headers SHA-256: ecbeea382e0486b26c870ada4d34429c6d2ed4b34d94356ccec6dc7466cdebb8
