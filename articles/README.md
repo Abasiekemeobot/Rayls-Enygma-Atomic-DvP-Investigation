@@ -52,7 +52,7 @@ In plain terms: the parties locked the relevant tokenised value into the arrange
 
 That is the core idea Project Guardian helped demonstrate: institutions can settle tokenised value on-chain while restricting who sees what.
 
-image
+![Screenshot](jpg%20screenshot.webp)
 
 Public record note: The tokenised SGD deposit contract used in the Project Guardian pilot is still visible on Polygonscan at 0x5E85C16A31284cCa21d3eD0f8d86002B00D73142. This supports the public record that the pilot ran on a public chain with restricted institutional access.
 
