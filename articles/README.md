@@ -1,6 +1,6 @@
-## How can two banks settle tokenized assets on-chain without revealing their balances to each other?
+# How can two banks settle tokenized assets on-chain without revealing their balances to each other?
 
-image
+![Image 1](1.jpg)
 
 Two banks can settle tokenized assets on-chain without revealing their full balances to each other. They do this with permissioned networks, cryptographic privacy tools, or shielded settlement designs that keep amounts and positions private from non-parties while still allowing atomic delivery-versus-payment.
 
@@ -12,7 +12,7 @@ Other programmes and networks have also explored this problem from institutional
 
 One important boundary runs through all of these approaches: privacy here means shielded from the public, not from the authorized auditor. Regulators and designated auditors can still be given the view they need; competitors and the general public do not.
 
-# Scenario card
+## Scenario card
 
 If you are still wondering how the settlement itself works, this simple picture helps.
 
@@ -22,10 +22,8 @@ They use a magic glass lockbox operated by a blindfolded robot referee. Leo puts
 
 That is the basic idea of atomic Delivery-versus-Payment with privacy: both sides deliver together, and outsiders do not see inside the boxes
 
-## Short History Of Private On-Chain Bank Settlement
-image
-
-
+# Short History Of Private On-Chain Bank Settlement
+![Image 2](2.jpg)
 
 The technical foundation began in 1985, when Shafi Goldwasser, Silvio Micali and Charles Rackoff published the foundational paper on zero-knowledge proofs. It showed that one party can convince another that a statement is true without revealing the underlying data.
 
@@ -37,9 +35,9 @@ From 2022 onward, institutional programmes combined these ideas with modern priv
 
 In short, zero-knowledge proofs and related privacy designs made it possible to move from fully transparent public ledgers to settlement that can hide balances from competitors while remaining auditable.
 
-## How It Works (Project Guardian)
+# How It Works (Project Guardian)
 
-Press enter or click to view image in full size
+![Image 3](3.jpg)
 
 
 Project Guardian is a collaborative programme led by the Monetary Authority of Singapore (MAS). It brings policymakers and financial institutions together to test asset tokenisation, digital-asset networks and related market designs while keeping financial stability in view.
@@ -58,62 +56,61 @@ image
 
 Public record note: The tokenised SGD deposit contract used in the Project Guardian pilot is still visible on Polygonscan at 0x5E85C16A31284cCa21d3eD0f8d86002B00D73142. This supports the public record that the pilot ran on a public chain with restricted institutional access.
 
-## Other Projects That Approached The Same Problem
+# Other Projects That Approached The Same Problem
 
-image 
-
+![Image 4](4.jpg)
 
 Several programmes have worked on the same problem: settle tokenised value between institutions without showing full balances to competitors, while still allowing oversight.
 
-# Project Guardian (MAS)
+## Project Guardian (MAS)
 DBS, J.P. Morgan and SBI ran a live cross-currency trade of tokenised SGD and JPY deposits on Polygon. Access was limited with verifiable credentials. The goal was atomic settlement among verified participants without opening every balance to the open public.
 
-# Canton Network
+## Canton Network
 Uses a need-to-know model. Each participant mainly sees the parts of a trade that concern them instead of a full public board of every position.
 
-# Rayls
+## Rayls
 Rayls describes Delivery-versus-Payment between institutions on its Private Networks using Enygma. Enygma Sovereign is presented as the production path for private institutional settlement. Rayls also took part in Brazil’s Drex pilot work, and Núclea has used Rayls for production tokenisation of corporate receivables since 2024. The open Enygma Public testnet is the place where independent checks (like the ones in this article) are easiest to run and document.
 
 Other efforts (Cari/Prividium-style designs, Project Mandala, Hyperledger Besu privacy toolkits, and privacy-layer work such as Aztec with exchanges) follow the same basic idea with different technical mixes: permissioned access, zero-knowledge proofs, encrypted notes, or need-to-know ledgers.
 
-# Projects Comparison (summary)
-Press enter or click to view image in full size
+## Projects Comparison (summary)
+![Comparison](comaparison.jpg)
 
-## Privacy Tools Used For This Kind Of Settlement
+# Privacy Tools Used For This Kind Of Settlement
 
 Institutions usually combine more than one technique:
 
-# Zero-knowledge proofs (zk-SNARKs and similar systems) : 
+## Zero-knowledge proofs (zk-SNARKs and similar systems) : 
 Prove a condition is true (enough funds, correct rules) without showing the full underlying balance.
 
-# Commitments and shielded notes : 
+## Commitments and shielded notes : 
 Represent value as cryptographic commitments or encrypted notes instead of plain account balances on a public board.
 Sub-transaction / need-to-know ledgers : Only the parties (and authorised roles) receive the data relevant to their leg of the trade.
 
-# Selective disclosure and viewing keys : 
+## Selective disclosure and viewing keys : 
 Designated auditors or regulators can be given a controlled view; competitors are not.
 
-#Permissioned access and credentials :
+## Permissioned access and credentials :
 Only verified institutions can take part.
 
-# Secure multi-party computation or related methods (in some designs):
+## Secure multi-party computation or related methods (in some designs):
 Joint checks without fully sharing raw private inputs.
 
 Different projects weight these tools differently. Some lean on need-to-know networks. Others lean on zero-knowledge or encrypted notes. The shared goal is the same: settle without broadcasting full positions to the market.
 
-## Where Rayls fits
+# Where Rayls fits
 Press enter or click to view image in full size
 
 
 Rayls approaches the problem in layers:
 
-# Rayls Sovereign
+## Rayls Sovereign
 Each institution can run its own private EVM chain. Internal tokenised deposits and assets stay inside that institution’s controlled environment.
 
-# Rayls Private Network + Enygma Sovereign
+## Rayls Private Network + Enygma Sovereign
 Several institutions connect their Sovereign chains through a private hub. This is the path Rayls describes for private interbank settlement and DvP — atomic exchange between institutions with confidentiality from other members and the public, plus an auditor/operator path for oversight. Rayls states this institutional DvP path is already in use on Private Networks.
 
-# Rayls Enygma Public (testnet pilot)
+## Rayls Enygma Public (testnet pilot)
 A public pilot where anyone can try private token-for-token settlement (DvP) with test tokens. Activity is shielded from the public, not from the auditor. This is a pilot, not production interbank volume.
 
 In short: Sovereign and Private Networks are the institutional settlement path; Enygma Public is the open pilot where independent checks are easiest to run and document.
@@ -147,33 +144,45 @@ The investigation also found auditor view-key escrow records. However, I did not
 
 The investigation, evidence files, and reproduction scripts are available here: https://github.com/Abasiekemeobot/Rayls-Enygma-Atomic-DvP-Investigation
 
-## Public vs shielded comparison
+# Public vs shielded comparison
 I also compared one shielded transfer with one public transfer on the same testnet. Both transfers involved 20 RLS from “drexter” to “IconerRealms”.
 
-# Shielded transfer
+## Shielded transfer
 Transaction: https://testnet-explorer.rayls.com/tx/0x20e73477e5f89fa893dc412f8e9f7ba943a70c7e927b692973a0f46edd1f6aa3
 
 Amount sent: 20 shielded RLS
+
 Total gas fee: 70.95 RLS
+
 Approximate network fee: 61.69 RLS
+
 Approximate Foundation fee: 9.25 RLS
+
 Client-side proof time: about 18 seconds
+
 Starting wallet balances observed: 1,328.913 shielded RLS and 197.6 public RLS
 Explorer block: 30,511,417
+
 The explorer showed the gas fee, Foundation fee component, and gas price. It did not show the 20 RLS transfer amount in the view I checked.
 
 Press enter or click to view image in full size
 
 
-# Public transfer
+## Public transfer
 Transaction: https://testnet-explorer.rayls.com/tx/0x49339e5147bf18e90f45fdbed35650dec7d3b8909a30f442de21f0bb32dfd285
 
 Amount sent: 20 public RLS
+
 Total gas fee: 78.04 RLS
+
 Approximate network fee: 67.86 RLS
+
 Approximate Foundation fee: 10.18 RLS
+
 Client-side proof time: about 11.5 seconds
+
 Explorer block: 30,511,663
+
 This time, the explorer showed the 20 RLS amount, gas fee, Foundation fee component, and transaction fee in USD.
 
 Press enter or click to view image in full size
@@ -198,7 +207,8 @@ The official testnet guide explains how to register, get tokens, shield, send an
 Testnet guide: https://docs.rayls.com/docs/try-enygma-public-on-testnet?utm_source=the_rail&utm_medium=medium&utm_campaign=deep_answer&utm_content=IconerRealms
 
 # Comparison Summary
-Press enter or click to view image in full size
+
+![Comparison 2](comapriosn%202.jpg)
 
 
 The comparison shows a clear difference in what the public explorer displayed. The shielded transfer amount was not shown, while the public transfer amount was visible. The DvP offer and settlement transactions also did not show their trade amounts in the public explorer views I checked. Those views mainly showed fee information.
@@ -278,7 +288,7 @@ You can find the scripts, transaction records, contract evidence and full findin
 
 https://github.com/Abasiekemeobot/Rayls-Enygma-Atomic-DvP-Investigation
 
-## Checklist
+# Checklist
 
 Before using a shielded settlement system, I would check the following:
 
@@ -290,7 +300,7 @@ Auditor access: Is there a documented way for an authorized auditor to view tran
 Key control: Who holds the auditor key, and how is access controlled?
 Evidence: Can another researcher reproduce the transaction checks using public records and available scripts?
 
-## Limitations
+# Limitations
 
 This investigation has some limits.
 
@@ -303,7 +313,7 @@ Wallet balances and proof-generation times were taken from the wallet interface.
 I did not run failure-injection tests to check what happens when a settlement stage fails.
 The testnet investigation should also be kept separate from the institutional Enygma Sovereign design described in Rayls documentation. I did not test a live institutional deployment.
 
-## Conclusion
+# Conclusion
 I ran a real shielded Delivery-versus-Payment on the Rayls Enygma Public testnet and compared it with one public transfer and one shielded transfer.
 
 The offer and settlement were linked by matching commitment and nullifier values. Three proof verifiers returned true. On the public explorer the trade amounts stayed hidden while fees remained visible. The same pattern appeared in the plain shielded transfer.
@@ -312,36 +322,36 @@ These results show how the privacy behaviour looks in practice on this testnet. 
 
 The full evidence, transaction hashes and limitations are published in the GitHub repository so others can check the same records.
 
-## FAQ
-Can the public see the amount in a shielded transfer?
+# FAQ
+## Can the public see the amount in a shielded transfer?
 
 In my tested shielded transfer, the public explorer view did not show the 20 RLS amount. It did show fee and gas information.
 
-Can an auditor see the transaction details?
+## Can an auditor see the transaction details?
 
 Rayls documentation describes an auditor role that can decrypt shielded transaction details. I did not independently test this because I did not have the Foundation’s private auditor key.
 
-Was this tested on mainnet?
+## Was this tested on mainnet?
 
 No. The investigation was performed on the Rayls Enygma Public Testnet.
 
-Did the DvP offer and settlement match?
+## Did the DvP offer and settlement match?
 
 Yes. The commitment and nullifier evidence linked the offer stage to the settlement stage.
 
-Were all the proofs verified?
+## Were all the proofs verified?
 
 No. Three proof verifiers returned “true”. One additional proof was decoded but not verified.
 
-Did the public and shielded transfers show the same information on the explorer?
+## Did the public and shielded transfers show the same information on the explorer?
 
 No. The public transfer view showed the 20 RLS amount. The shielded transfer view did not show its amount.
 
-Where can someone check the investigation?
+## Where can someone check the investigation?
 
 The repository contains the report, evidence files, and reproduction scripts: https://github.com/Abasiekemeobot/Rayls-Enygma-Atomic-DvP-Investigation
 
-## References
+# References
 
 Investigation repository
 https://github.com/Abasiekemeobot/Rayls-Enygma-Atomic-DvP-Investigation
