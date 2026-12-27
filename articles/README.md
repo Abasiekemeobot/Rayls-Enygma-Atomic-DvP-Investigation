@@ -99,7 +99,7 @@ Joint checks without fully sharing raw private inputs.
 Different projects weight these tools differently. Some lean on need-to-know networks. Others lean on zero-knowledge or encrypted notes. The shared goal is the same: settle without broadcasting full positions to the market.
 
 # Where Rayls fits
-Press enter or click to view image in full size
+![Where Rayls fits](where%20rayls%20fit.jpg)
 
 
 Rayls approaches the problem in layers:
@@ -120,18 +120,17 @@ I ran a shielded Delivery-versus-Payment (DvP) test on the Rayls Enygma Public T
 
 The offer-side account, “drexter”, offered 2 RLS in exchange for 2 shielded USDR from “IconerRealms”.
 
-Press enter or click to view image in full size
+![Drexter offered](drexter%20offered.webp)
 
-
+![IconerRealms acceptance](iconerrealms%20acceptance.webp)
 
 
 The offer transaction was: https://testnet-explorer.rayls.com/tx/0x48055891069e1ba0f575a6e92b9b40c21b8f84b47d3930d0fe1208800ce70eb1
 
-Press enter or click to view image in full size
+![DvP offering](dvp%20offering.webp)
 
 The settlement transaction was: https://testnet-explorer.rayls.com/tx/0x9e0730a4df5ef91d13786b9e838d1fae1a88b652c19e1340b20bb2b591b7eb73
-
-Press enter or click to view image in full size
+![DvP settlement](dvp%20settlemnt.webp)
 
 
 I checked the transaction records and found that the commitment linked the offer to the settlement. The nullifier also linked the coin-locking stage to the coin-unlocking stage.
@@ -165,7 +164,7 @@ Explorer block: 30,511,417
 
 The explorer showed the gas fee, Foundation fee component, and gas price. It did not show the 20 RLS transfer amount in the view I checked.
 
-Press enter or click to view image in full size
+![Shielded transactions](shielded%20trs.webp)
 
 
 ## Public transfer
@@ -185,10 +184,11 @@ Explorer block: 30,511,663
 
 This time, the explorer showed the 20 RLS amount, gas fee, Foundation fee component, and transaction fee in USD.
 
-Press enter or click to view image in full size
+![Public view](pubiic%20sho.webp)
 
 
 # How to reproduce this experiment
+
 You can repeat the basic test yourself on the Rayls Enygma Public Testnet. You do not need to run a blockchain node.
 
 Open the testnet: https://enygma-testnet.rayls.com/
